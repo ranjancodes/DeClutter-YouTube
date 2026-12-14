@@ -1,12 +1,15 @@
 ! YouTube: hide Shorts shelves and cards
 www.youtube.com##ytd-reel-shelf-renderer
-www.youtube.com##ytd-rich-shelf-renderer:has(ytm-shorts-lockup-view-model-v2)
+www.youtube.com##ytd-rich-section-renderer:has(#title:has-text(/^Shorts$/i))
+www.youtube.com##ytd-rich-shelf-renderer:has(#title:has-text(/^Shorts$/i))
+www.youtube.com##ytm-shorts-lockup-view-model-v2:upward(ytd-rich-shelf-renderer)
 www.youtube.com##ytd-item-section-renderer:has(ytm-shorts-lockup-view-model-v2)
+www.youtube.com##ytd-rich-item-renderer:has(ytm-shorts-lockup-view-model-v2)
 www.youtube.com##ytd-rich-item-renderer:has([overlay-style="SHORTS"])
 www.youtube.com##ytd-video-renderer:has([overlay-style="SHORTS"])
 www.youtube.com##ytd-grid-video-renderer:has([overlay-style="SHORTS"])
 
-! YouTube: hide Shorts tab, chips, and navigation entries
+! YouTube: hide Shorts tabs, chips, and navigation entries
 www.youtube.com##[title="Shorts"]
 www.youtube.com##tp-yt-paper-tab:has-text(/^Shorts$/i)
 www.youtube.com##yt-chip-cloud-chip-renderer:has-text(/^Shorts$/i)
@@ -17,8 +20,10 @@ www.youtube.com##ytd-mini-guide-entry-renderer:has(.title:has-text(/^Shorts$/i))
 ! YouTube: hide recommendations beside videos
 www.youtube.com###secondary
 www.youtube.com###related
+www.youtube.com##ytd-watch-next-secondary-results-renderer
+www.youtube.com##ytd-compact-video-renderer
 
-! YouTube: hide next-video button, end-screen recommendations, and radio mixes
+! YouTube: hide next-video button, end-screen recommendations, and mixes
 www.youtube.com##a.ytp-next-button.ytp-button
 www.youtube.com##.ytp-endscreen-content
 www.youtube.com##.ytp-ce-element
